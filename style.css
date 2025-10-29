@@ -1,0 +1,127 @@
+header {
+    background-color: #007664;
+    display: flex;
+    height: 75px;
+    position: relative;
+}
+.logo {
+    height: 40px;
+    position: absolute;
+    left: 20%;
+    top: 20px;
+}
+.headerLinksProblem {
+    position: absolute;
+    right: 25%;
+    color: rgb(230, 230, 230);
+    font-size: large;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.headerLinksCoin {
+    position: absolute;
+    right: 15%;
+    color:rgb(230, 230, 230);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.headerLinksTeam {
+    position: absolute;
+    right: 8%;
+    color:rgb(230, 230, 230);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: large;
+}
+.firstBackgroundImg {
+    height: 320px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -1;
+}
+.backgroundMessage1 {
+    position: absolute;
+    font-size: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(230, 230, 230);
+    top: 25%;
+    left: 35%
+}
+.problemPartTitle {
+    color: #007765;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+}
+.problemPartMain1 {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50%;
+    position: relative;
+    text-align: left;
+    left: 25%;
+    font-size: larger;  
+}
+.problemPartMain2 {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50%;
+    position: relative;
+    text-align: left;   
+    left: 25%;
+    font-size: larger;
+}
+.problemPartMain3 {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50%;
+    position: relative;
+    text-align: left;   
+    left: 25%;
+    font-size: larger;      
+}
+.problemPartMainEnd {
+    font-family: Arial, Helvetica, sans-serif;
+    max-width: 50%;
+    position: relative;
+    text-align: left;   
+    left: 25%;
+    font-size: larger; 
+    margin-bottom: 65px;
+}
+.secondBackgroundImg {
+    z-index: -1;
+    width: 100vw
+} 
+.secondBackgroundMessage {
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    max-width: 50%;
+    position: absolute;
+    left: 28%;
+    top: 940px;
+    color: white;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+.PPCTitle {
+    font-size: 40px;
+    color: #007765;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 5px;
+}
+.PPCLogo {
+    height: 75px;
+    position: relative;
+    left: 25%
+}
+.PPCMain1 {
+    font-family: Arial, Helvetica, sans-serif;
+    position: relative;
+    left: 30%;
+    text-align: left;
+    bottom: 50px;
+    max-width: 20%;
+}
